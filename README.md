@@ -183,6 +183,10 @@ rules:
   - MATCH,住宅出口
 ```
 
+如果直接从机场订阅中复制过来的，也可写成以下格式：
+  proxies:
+      ['剩余流量：999.54 GB', 套餐到期：长期有效, 🇭🇰香港高速01|BGP|CMCU, 🇭🇰香港高速02|BGP|CMCU, 🇭🇰香港高速03|BGP|CMCU, 🇭🇰香港高速04|BGP|CMCU, 🇸🇬新加坡高速01|BGP|CTCUCM, 🇸🇬新加坡高速02|BGP|CTCUCM, 🇸🇬新加坡高速03|BGP|CTCUCM, 🇸🇬新加坡高速04|BGP|CTCUCM, 🇸🇬新加坡高速05|BGP|CTCU, 🇸🇬新加坡高速06|BGP|CTCU, 🇯🇵日本高速01|BGP|CTCUCM, 🇯🇵日本高速02|BGP|CTCUCM, 🇯🇵日本高速03|BGP|CTCUCM, 🇯🇵日本高速04|BGP|CTCUCM, 🇺🇸美国高速01|CTCU|0.1x, 🇺🇸美国高速02|CTCU|0.1x, 🇬🇧英国伦敦01|CTCU|0.1x, 🇬🇧英国伦敦02|CTCU|0.1x, 🇨🇳台湾高速02|BGP|流媒体]
+
 ### 第三步：修改参数
 
 需要修改的内容：
